@@ -21,7 +21,7 @@
   <img src="https://i.ibb.co.com/zhpgkjfv/banne.png" alt="Banner" width="1000">
 </p>
 
-<h1 align="center">Hi 👋, I'm Khalekuzzaman </h1>
+<h1 align="center">Hi 👋, I'm Khalekuzzaman Murad</h1>
 <h3 align="center">🚀  Full Stack Developer  |  Bangladesh</h3>
 
 <p align="center">
