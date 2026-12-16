@@ -25,7 +25,7 @@
 </p>
 
 ---
-## 🧑‍💻 About me
+## 🧑‍💻 About
 
 <table align="center">
 <tr>
